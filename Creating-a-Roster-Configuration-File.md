@@ -113,6 +113,3 @@ The names of the attributes displayed on SparkBot's roster are slightly differen
 * secondaryWeapon
 * weight
 * notes
-
-## Roster Samples
-Some of the other pages in this wiki contain roster samples. Take a look if you're stuck or just looking for ideas on how to spice up your next war!
